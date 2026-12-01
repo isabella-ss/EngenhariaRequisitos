@@ -6,11 +6,13 @@ Repositório destinado ao compartilhamento e organização dos materiais da disc
 
 Neste repositório estão organizados os materiais utilizados e desenvolvidos durante a disciplina:
 
-- **Atividades**
+- **Atividades completas**
 - **Requisitos**
 - **Códigos**
 - **Projetos**
 - **Mesa já - ACE**
+- **Assets -- pdf's, slides, fotos**
+- **Pesquisa e dados recolhidos (Mesa já)**
 
 ---
 
