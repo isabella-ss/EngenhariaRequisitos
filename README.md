@@ -10,11 +10,12 @@ Neste repositório estão organizados os materiais utilizados e desenvolvidos du
 - **Requisitos**
 - **Códigos**
 - **Projetos**
+- **Mesa já - ACE**
 
 ---
 
 ## 👥 Participantes
-
+**aperte no nome de cada participante para visitar o repositório**
 | Participante |
 |---|
 | [Isabella Saboia](https://github.com/isabella-ss) |
